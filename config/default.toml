@@ -1,0 +1,38 @@
+[app]
+name = "Verdikt"
+environment = "development"
+host = "0.0.0.0"
+port = 8000
+api_prefix = "/api/v1"
+allowed_origins = ["http://localhost:3000"]
+
+[database]
+url = "postgres://verdikt:verdikt@localhost:5432/verdikt"
+max_connections = 20
+min_connections = 5
+acquire_timeout_seconds = 30
+
+[redis]
+url = "redis://localhost:6379/0"
+
+[auth]
+secret_key = "change-me-in-production-must-be-at-least-32-bytes-long"
+access_token_expire_minutes = 30
+refresh_token_expire_days = 7
+api_key_prefix = "vk_"
+
+[agent]
+heartbeat_interval_seconds = 60
+heartbeat_timeout_seconds = 300
+
+[alerts]
+evaluation_interval_seconds = 30
+default_grace_period_seconds = 300
+default_failure_tolerance = 1
+
+[metrics]
+retention_days = 365
+
+[data_consent]
+collection_enabled = false
+anonymization_salt = "change-me-anonymization-salt"

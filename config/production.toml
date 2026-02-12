@@ -1,0 +1,7 @@
+[app]
+environment = "production"
+allowed_origins = ["https://app.verdikt.io"]
+
+[database]
+max_connections = 50
+min_connections = 10

@@ -1,0 +1,33 @@
+[package]
+name = "verdikt-agent"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Verdikt Agent — monitors cron jobs on user servers"
+
+[[bin]]
+name = "verdikt-agent"
+path = "src/main.rs"
+
+[dependencies]
+verdikt-core = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+reqwest = { workspace = true }
+clap = { workspace = true }
+cron = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+comfy-table = { workspace = true }
+console = { workspace = true }
+dotenvy = { workspace = true }
+anyhow = { workspace = true }
+sysinfo = "0.32"
+hostname = "0.4"
+
+[lints]
+workspace = true
